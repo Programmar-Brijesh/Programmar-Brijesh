@@ -40,25 +40,29 @@
 ### Backend & Databases
 <a href="https://skillicons.dev">
   <img src="https://skillicons.dev/icons?i=php,laravel,mysql,nodejs&theme=dark" alt="Backend Stack" />
-</a>  
+</a>
+
 `PHP` `Laravel` `MySQL` `Node.js` `REST APIs` `Auth & Middleware`
 
 ### Frontend & UI
 <a href="https://skillicons.dev">
   <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,bootstrap,tailwind&theme=dark" alt="Frontend Stack" />
-</a>  
+</a>
+
 `HTML5` `CSS3` `JavaScript` `React` `Next.js` `Tailwind CSS` `Bootstrap`
 
 ### Mobile & Cross-Platform
 <a href="https://skillicons.dev">
   <img src="https://skillicons.dev/icons?i=flutter,dart,firebase&theme=dark" alt="Mobile Stack" />
-</a>  
+</a>
+
 `Flutter` `Dart` `Firebase` `WebSockets`
 
 ### Tools & Workflows
 <a href="https://skillicons.dev">
   <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,npm,cloudflare&theme=dark" alt="Tools Stack" />
-</a>  
+</a>
+
 `Git` `GitHub` `GitHub Actions` `VS Code` `npm` `Cloudflare`
 
 ---
@@ -88,21 +92,6 @@ A cross-platform chess application built with **Flutter & Dart**, supporting bot
 ### Other Work
 * **FilePilot:** Cross-platform Flutter utility app for everyday file tasks, image compression, and PDF handling.
 * **Developer Portfolio ([developerbrijesh.in](https://developerbrijesh.in)):** Personal portfolio featuring interactive web animations and custom frontend experiments.
-
----
-
-## GitHub Activity
-
-<table>
-  <tr>
-    <td width="50%">
-      <img src="https://github-readme-stats.vercel.app/api?username=Programmar-Brijesh&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080B10&title_color=39FF88&icon_color=00E5FF&text_color=E8F0F7" alt="GitHub Stats" width="100%" />
-    </td>
-    <td width="50%">
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=Programmar-Brijesh&theme=tokyonight&hide_border=true&background=080B10&ring=00E5FF&fire=39FF88&currStreakNum=E8F0F7" alt="GitHub Streak" width="100%" />
-    </td>
-  </tr>
-</table>
 
 <img src="assets/cyber-circuit.svg" alt="Cyber Circuit" width="100%" />
 
