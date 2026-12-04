@@ -37,33 +37,44 @@
 
 ## Technical Stack
 
-### Backend & Databases
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=php,laravel,mysql,nodejs&theme=dark" alt="Backend Stack" />
-</a>
-
-`PHP` `Laravel` `MySQL` `Node.js` `REST APIs` `Auth & Middleware`
-
-### Frontend & UI
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,bootstrap,tailwind&theme=dark" alt="Frontend Stack" />
-</a>
-
-`HTML5` `CSS3` `JavaScript` `React` `Next.js` `Tailwind CSS` `Bootstrap`
-
-### Mobile & Cross-Platform
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase&theme=dark" alt="Mobile Stack" />
-</a>
-
-`Flutter` `Dart` `Firebase` `WebSockets`
-
-### Tools & Workflows
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,npm,cloudflare&theme=dark" alt="Tools Stack" />
-</a>
-
-`Git` `GitHub` `GitHub Actions` `VS Code` `npm` `Cloudflare`
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Backend & Databases</h3>
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=php,laravel,mysql,nodejs&theme=dark" alt="Backend Stack" />
+      </a>
+      <br/><br/>
+      <code>PHP</code> <code>Laravel</code> <code>MySQL</code> <code>Node.js</code> <code>REST APIs</code> <code>Auth & Middleware</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Frontend & UI</h3>
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,bootstrap,tailwind&theme=dark" alt="Frontend Stack" />
+      </a>
+      <br/><br/>
+      <code>HTML5</code> <code>CSS3</code> <code>JavaScript</code> <code>React</code> <code>Next.js</code> <code>Tailwind CSS</code> <code>Bootstrap</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Mobile & Cross-Platform</h3>
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=flutter,dart,firebase&theme=dark" alt="Mobile Stack" />
+      </a>
+      <br/><br/>
+      <code>Flutter</code> <code>Dart</code> <code>Firebase</code> <code>WebSockets</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Tools & Workflows</h3>
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,npm,cloudflare&theme=dark" alt="Tools Stack" />
+      </a>
+      <br/><br/>
+      <code>Git</code> <code>GitHub</code> <code>GitHub Actions</code> <code>VS Code</code> <code>npm</code> <code>Cloudflare</code>
+    </td>
+  </tr>
+</table>
 
 ---
 
