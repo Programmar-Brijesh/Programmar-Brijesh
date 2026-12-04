@@ -1,30 +1,35 @@
 <div align="center">
   <h1>Brijesh Verma</h1>
   <p>
-    <strong>Full-Stack PHP & Laravel Developer</strong> • <strong>Flutter & Dart Engineer</strong> • <strong>API Integration Builder</strong>
+    <strong>Full-Stack PHP & Laravel Engineer</strong> • <strong>Cross-Platform Flutter Developer</strong> • <strong>API Integration Architect</strong>
   </p>
   <p>
-    Building reliable web backends, third-party API workflows, and cross-platform applications under <strong>PROGRAMMER BRIJESH</strong> & <strong>DarkCypher</strong>.
+    Building scalable web backends, automated e-commerce API integrations, and real-time mobile applications under <strong>PROGRAMMER BRIJESH</strong> & <strong>DarkCypher</strong>.
+  </p>
+  <p>
+    <a href="https://developerbrijesh.in">Portfolio</a> •
+    <a href="https://www.linkedin.com/in/brijesh-verma-2038bb294/">LinkedIn</a> •
+    <a href="https://github.com/Programmar-Brijesh">GitHub</a>
   </p>
 </div>
 
 ---
 
-## About Me
+## Professional Summary
 
 <table>
   <tr>
     <td width="60%" valign="top">
       <p>
-        I am a software developer focused on practical, maintainable engineering—from <strong>Laravel</strong> applications and <strong>Shopify / Amazon SP-API</strong> integrations to cross-platform <strong>Flutter</strong> apps.
+        Results-driven Full-Stack Software Developer specializing in <strong>PHP/Laravel backend engineering</strong>, <strong>third-party API ecosystems (Shopify & Amazon SP-API)</strong>, and <strong>cross-platform Flutter applications</strong>.
       </p>
       <p>
-        Instead of overcomplicating solutions, I focus on clean architecture, predictable data flow, proper error handling, and debugging real-world issues thoroughly.
+        Experienced in designing fault-tolerant data pipelines, structuring clean relational databases, and diagnosing complex production bottlenecks from root cause to resolution.
       </p>
       <ul>
-        <li><strong>Backend & Integrations:</strong> Laravel, PHP, MySQL, REST APIs, webhooks, background processing, and external API synchronization.</li>
-        <li><strong>Frontend & Mobile:</strong> Responsive interfaces, Blade/JS/React/Next.js, and Flutter/Dart applications with real-time state handling.</li>
-        <li><strong>Engineering Mindset:</strong> Clear root-cause debugging, structured code, and shipping features that hold up in production.</li>
+        <li><strong>Backend & API Engineering:</strong> Multi-tenant Laravel applications, RESTful APIs, webhook pipelines, queue workers, and schema validation.</li>
+        <li><strong>Mobile & Real-Time Systems:</strong> Cross-platform Flutter & Dart apps powered by WebSockets and Firebase state synchronization.</li>
+        <li><strong>Production Reliability:</strong> Defensive error handling, API rate-limit management, caching strategies, and clean, maintainable codebases.</li>
       </ul>
     </td>
     <td width="40%" valign="middle">
@@ -35,7 +40,7 @@
 
 ---
 
-## Technical Stack
+## Technical Skills
 
 <table>
   <tr>
@@ -66,7 +71,7 @@
       <code>Flutter</code> <code>Dart</code> <code>Firebase</code> <code>WebSockets</code>
     </td>
     <td width="50%" valign="top">
-      <h3>Tools & Workflows</h3>
+      <h3>DevOps & Tooling</h3>
       <a href="https://skillicons.dev">
         <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,npm,cloudflare&theme=dark" alt="Tools Stack" />
       </a>
@@ -78,33 +83,27 @@
 
 ---
 
-## Projects
+## Key Engineering Projects
 
-### ZeoSync (AmazonSync)
-A Laravel-based integration system connecting **Shopify** stores with **Amazon Seller Central** for catalog handling, product mapping, and inventory synchronization.
+### ZeoSync (AmazonSync) — *E-Commerce API Integration Platform*
+A production-oriented Laravel middleware engine connecting **Shopify** stores with **Amazon Seller Central** to automate catalog ingestion, attribute mapping, and real-time inventory synchronization.
 
 <img src="assets/zeosync-architecture.svg" alt="ZeoSync Architecture" width="100%" />
 
-* **Key Work:** Shopify Admin API ingestion, variant data normalization, Amazon SP-API request validation, caching, and unified error handling.
-* **Stack:** `PHP` `Laravel` `MySQL` `Shopify API` `Amazon SP-API`
+* **System Design:** Built automated ingestion pipelines using Shopify Admin API, normalizing complex product variant schemas before validating and dispatching feeds to Amazon SP-API.
+* **Reliability & Scale:** Implemented rate-limit throttling, intelligent caching layers to minimize redundant API calls, and a unified error-handling system for merchant diagnostics.
+* **Technologies:** `PHP` `Laravel` `MySQL` `Shopify Admin API` `Amazon SP-API`
 
 ---
 
-### DarkCypher Chess
-A cross-platform chess application built with **Flutter & Dart**, supporting both online multiplayer and local two-player gameplay.
+### DarkCypher Chess — *Real-Time Multiplayer Chess Application*
+A cross-platform chess engine built in **Flutter & Dart**, supporting both low-latency online multiplayer matchmaking and local two-player competitive play.
 
 <img src="assets/darkcypher-architecture.svg" alt="DarkCypher Chess Architecture" width="100%" />
 
-* **Key Work:** Real-time matchmaking via WebSockets, server-authoritative game state validation, Firebase integration, and smooth board UI.
-* **Stack:** `Flutter` `Dart` `Firebase` `WebSockets`
-
----
-
-### Other Work
-* **FilePilot:** Cross-platform Flutter utility app for everyday file tasks, image compression, and PDF handling.
-* **Developer Portfolio ([developerbrijesh.in](https://developerbrijesh.in)):** Personal portfolio featuring interactive web animations and custom frontend experiments.
-
-<img src="assets/cyber-circuit.svg" alt="Cyber Circuit" width="100%" />
+* **System Design:** Engineered a server-authoritative game loop over WebSockets to validate moves in real time, prevent state desynchronization, and maintain smooth board interactions.
+* **Core Features:** Integrated Firebase authentication, session recovery, full move-history state tracking, and responsive cross-platform UI.
+* **Technologies:** `Flutter` `Dart` `Firebase` `WebSockets`
 
 ---
 
