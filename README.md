@@ -1,109 +1,124 @@
 <div align="center">
   <img src="assets/hero-banner-glitch.svg" alt="Brijesh Verma - Cyber Circuit Banner" width="100%" />
 
+  <br/>
+
   <a href="https://github.com/Programmar-Brijesh">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=500&size=20&duration=4000&pause=1000&color=39FF88&center=true&vCenter=true&width=600&lines=PHP+%26+Laravel+Developer;Full-Stack+Developer;API+Integration+Developer;Flutter+%26+Dart+Developer;Software+Problem+Solver;DarkCypher+Project+Creator" alt="Typing Animation" />
+    <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=21&duration=3500&pause=1000&color=39FF88&center=true&vCenter=true&width=650&lines=Full-Stack+PHP+%26+Laravel+Engineer;API+Architecture+%26+Integrations+(Shopify+%7C+Amazon);Cross-Platform+Flutter+%26+Dart+Developer;Creator+of+DarkCypher+%26+ZeoSync" alt="Typing Animation" />
   </a>
 
-  <br/>
-  <p align="center" style="font-family: monospace;">
-    <code style="color: #00E5FF; background: transparent;">"Build. Debug. Engineer. Repeat."</code>
+  <p>
+    <code>"Build. Debug. Engineer. Repeat."</code>
   </p>
-</div>
 
-<div align="center">
   <img src="assets/neon-waveform.svg" alt="Waveform Divider" width="100%" />
 </div>
 
-## ▰ System Initialization
-
-<div align="center">
-  <img src="assets/terminal-animation.svg" alt="Developer Terminal Boot Sequence" width="700" />
-</div>
-
-I am a **PHP & Laravel Developer**, cross-platform **Flutter Engineer**, and full-stack software problem solver building under the identity **PROGRAMMER BRIJESH** (project alias: **DarkCypher**). 
-
-My engineering focus revolves around practical application building, debugging complex production-style anomalies, integrating external APIs (like Shopify and Amazon SP-API), and designing resilient software architectures. I rely on deep foundational understanding to decompose problems, review implementations, and enforce technical integrity.
-
-<div align="center">
-  <img src="assets/neon-waveform.svg" alt="Waveform Divider" width="100%" />
-</div>
-
-## ▰ Core Technical Stack
-
-<div align="center">
-  
-### ⚙️ Backend & Architecture
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=php,laravel,mysql,nodejs&theme=dark" alt="Backend Technologies" />
-</a>
 <br/>
-<p><sub>REST APIs | JSON | Auth Workflows | Middleware | Database Fundamentals (MySQL/SQL)</sub></p>
 
-### 💻 Frontend Development
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,bootstrap,tailwind&theme=dark" alt="Frontend Technologies" />
-</a>
-<br/>
-<p><sub>Blade Templates | Responsive UI | CSS Animations | React & Next.js</sub></p>
+## `01` // SYSTEM INITIALIZATION
 
-### 📱 Mobile & Cross-Platform
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase&theme=dark" alt="Mobile Technologies" />
-</a>
-<br/>
-<p><sub>Flutter | Dart | Cross-Platform Builds | Mobile UI/UX | Firebase Integration</sub></p>
-
-### 🛠 Tools, Deployment & Automation
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,npm,cloudflare&theme=dark" alt="Tools and Deployment" />
-</a>
-<br/>
-<p><sub>Composer | npm | Git Workflows | XAMPP | Cloudflare Workers | Troubleshooting & API Debugging</sub></p>
-
-</div>
-
-<div align="center">
-  <img src="assets/neon-waveform.svg" alt="Waveform Divider" width="100%" />
-</div>
-
-## ▰ Technical Architecture & Projects
-
-### 1️⃣ ZeoSync / AmazonSync
-**A high-performance Shopify-to-Amazon integration engine.**
-This Laravel-based backend bridges Shopify stores with Amazon Seller Central, handling complex API request flows, data mapping, and inventory synchronization.
-
-<div align="center">
-  <img src="assets/zeosync-architecture.svg" alt="ZeoSync Data Flow Architecture" width="800" />
-</div>
-
-* **Architecture Highlights:** Shopify Admin API ingestion, dynamic product variant schemas, caching optimizations, Amazon SP-API request validation, and resilient API error handling.
-* **Tech Stack:** Laravel, PHP, MySQL, Shopify API, Amazon SP-API.
+<table border="0" width="100%">
+  <tr>
+    <td width="55%" valign="top">
+      <p>
+        I am <strong>Brijesh Verma</strong> (aka <strong>PROGRAMMER BRIJESH</strong> / <strong>DarkCypher</strong>) — a Full-Stack Engineer focused on building resilient web backends, high-throughput API integrations, and cross-platform mobile apps.
+      </p>
+      <p>
+        My core strength lies in decomposing complex production anomalies, engineering scalable <strong>Laravel</strong> systems, bridging <strong>Shopify & Amazon SP-API</strong> ecosystems, and shipping clean <strong>Flutter</strong> experiences.
+      </p>
+      <p>
+        <code>STATUS: ONLINE</code> &nbsp;|&nbsp; <code>FOCUS: SCALABLE BACKENDS & APIS</code>
+      </p>
+    </td>
+    <td width="45%" align="center" valign="middle">
+      <img src="assets/terminal-animation.svg" alt="Developer Terminal Boot Sequence" width="100%" />
+    </td>
+  </tr>
+</table>
 
 <br/>
 
-### 2️⃣ DarkCypher Chess
-**Cross-platform local and online multiplayer chess application.**
-Built entirely with Flutter and Dart, blending complex game-state management with real-time server-authoritative matchmaking.
+## `02` // TECH STACK MATRIX
 
 <div align="center">
-  <img src="assets/darkcypher-architecture.svg" alt="DarkCypher Chess Architecture" width="800" />
+  <table width="100%">
+    <tr>
+      <td width="50%" align="center" valign="top">
+        <h4>⚙️ Backend & APIs</h4>
+        <a href="https://skillicons.dev">
+          <img src="https://skillicons.dev/icons?i=php,laravel,mysql,nodejs&theme=dark" alt="Backend" />
+        </a>
+        <br/>
+        <sub>REST APIs • Middleware • Auth • SQL Optimization</sub>
+      </td>
+      <td width="50%" align="center" valign="top">
+        <h4>💻 Frontend & UI</h4>
+        <a href="https://skillicons.dev">
+          <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,bootstrap,tailwind&theme=dark" alt="Frontend" />
+        </a>
+        <br/>
+        <sub>Blade • Responsive UI • React/Next.js • Motion</sub>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" align="center" valign="top">
+        <h4>📱 Mobile & Cross-Platform</h4>
+        <a href="https://skillicons.dev">
+          <img src="https://skillicons.dev/icons?i=flutter,dart,firebase&theme=dark" alt="Mobile" />
+        </a>
+        <br/>
+        <sub>Flutter • Dart • Firebase • Real-time State</sub>
+      </td>
+      <td width="50%" align="center" valign="top">
+        <h4>🛠️ DevOps & Tooling</h4>
+        <a href="https://skillicons.dev">
+          <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,npm,cloudflare&theme=dark" alt="Tools" />
+        </a>
+        <br/>
+        <sub>Git Workflows • CI/CD • Cloudflare • API Debugging</sub>
+      </td>
+    </tr>
+  </table>
 </div>
-
-* **Architecture Highlights:** WebSocket matchmaking, Firebase Auth integration, server-authoritative state management, and real-time multiplayer capability.
-* **Tech Stack:** Flutter, Dart, Firebase, WebSockets.
 
 <br/>
 
-### 3️⃣ FilePilot & Developer Portfolio
-* **FilePilot:** An everyday utility application built in Flutter featuring robust file utilities, image compression, PDF handling, and reusable cross-platform UI components.
-* **Programmer Brijesh Portfolio:** A highly-animated, technically accurate digital identity utilizing HTML, CSS, JavaScript, and custom SVG motion graphics.
+## `03` // FEATURED ARCHITECTURES
+
+### ⚡ ZeoSync (AmazonSync)
+> **High-Performance Shopify-to-Amazon Integration Engine**  
+> Bridges Shopify stores with Amazon Seller Central using automated catalog mapping, schema validation, and fault-tolerant inventory synchronization.
 
 <div align="center">
-  <img src="assets/neon-waveform.svg" alt="Waveform Divider" width="100%" />
+  <img src="assets/zeosync-architecture.svg" alt="ZeoSync Data Flow Architecture" width="90%" />
 </div>
 
-## ▰ System Telemetry
+* **Core Engineering:** Shopify Admin API ingestion, Amazon SP-API request signing/validation, queue-based caching, and unified error recovery.
+* **Stack:** `PHP` `Laravel` `MySQL` `Shopify API` `Amazon SP-API`
+
+---
+
+### ♟️ DarkCypher Chess
+> **Real-Time Multiplayer & Offline Cross-Platform Chess Engine**  
+> Built from scratch in Flutter & Dart, combining low-latency WebSocket matchmaking with server-authoritative game state validation.
+
+<div align="center">
+  <img src="assets/darkcypher-architecture.svg" alt="DarkCypher Chess Architecture" width="90%" />
+</div>
+
+* **Core Engineering:** WebSocket matchmaking, Firebase Auth, anti-cheat state synchronization, and responsive board rendering.
+* **Stack:** `Flutter` `Dart` `Firebase` `WebSockets`
+
+---
+
+### 📂 Other Notable Builds
+* **FilePilot:** Cross-platform Flutter utility suite featuring offline image compression, PDF manipulation, and modular UI components.
+* **Developer Portfolio (`developerbrijesh.in`):** Custom-engineered personal hub built with Vanilla JS, HTML5 Canvas physics, and bespoke SVG animations.
+
+<br/>
+
+## `04` // SYSTEM TELEMETRY
 
 <div align="center">
   <table>
@@ -117,46 +132,44 @@ Built entirely with Flutter and Dart, blending complex game-state management wit
     </tr>
   </table>
 
- <!-- Animated Procedural Cyber Circuit -->
+  <br/>
+
   <img src="assets/cyber-circuit.svg" alt="Cyber Circuit Animation" width="100%" />
-
-<div align="center">
-  <img src="assets/neon-waveform.svg" alt="Waveform Divider" width="100%" />
-</div>
-
-## ▰ CONNECT WITH BRIJESH
-
-<div align="center">
-  <img src="assets/contact-terminal.svg" alt="Connection Terminal" width="800" />
 </div>
 
 <br/>
 
-<!-- Premium Animated Cyber Cards Grid -->
+## `05` // ESTABLISH CONNECTION
+
 <div align="center">
+  <img src="assets/contact-terminal.svg" alt="Connection Terminal" width="85%" />
+
+  <br/><br/>
+
   <a href="https://developerbrijesh.in">
-    <img src="assets/btn-portfolio.svg" alt="Portfolio" width="380" />
+    <img src="assets/btn-portfolio.svg" alt="Portfolio" width="360" />
   </a>
+  &nbsp;
   <a href="https://github.com/Programmar-Brijesh">
-    <img src="assets/btn-github.svg" alt="GitHub" width="380" />
+    <img src="assets/btn-github.svg" alt="GitHub" width="360" />
   </a>
   <br/>
   <a href="https://www.linkedin.com/in/brijesh-verma-2038bb294/">
-    <img src="assets/btn-linkedin.svg" alt="LinkedIn" width="380" />
+    <img src="assets/btn-linkedin.svg" alt="LinkedIn" width="360" />
   </a>
+  &nbsp;
   <a href="https://www.youtube.com/@Brijesh_Web_Dev">
-    <img src="assets/btn-youtube.svg" alt="YouTube" width="380" />
+    <img src="assets/btn-youtube.svg" alt="YouTube" width="360" />
   </a>
   <br/>
   <a href="https://www.instagram.com/darkcypher.exe/">
-    <img src="assets/btn-instagram.svg" alt="Instagram" width="380" />
+    <img src="assets/btn-instagram.svg" alt="Instagram" width="360" />
   </a>
-</div>
-<div align="center">
-  <br/>
-  <img src="assets/rotating-hud.svg" alt="HUD Interface" width="120" height="120" />
-  <br/>
-  <p align="center" style="font-family: monospace; color: #E8F0F7; margin-top: 15px;">
+
+  <br/><br/>
+
+  <img src="assets/rotating-hud.svg" alt="HUD Interface" width="100" height="100" />
+  <p>
     <code>system.exit(0); // Build with purpose. Debug with evidence. Ship with confidence.</code>
   </p>
 </div>
