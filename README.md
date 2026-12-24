@@ -89,7 +89,7 @@
 ### CypherLab — *Privacy-First Client-Side Utility Suite*
 A browser-private platform offering **10+ everyday developer & privacy utilities** (QR generator, image compressor, JSON formatter, password tools, PDF utilities) alongside practical tech blogs—running strictly client-side with zero file uploads or sign-ups.
 
-* **Live Site:** https://cypherlab.in/?utm_source=github&utm_medium=referral&utm_campaign=profile_readme
+* **Live Site:** [cypherlab.in](https://cypherlab.in/?utm_source=github&utm_medium=referral&utm_campaign=profile_readme)
 * **Architecture & Privacy:** Modular zero-dependency Vanilla JS & Web APIs so sensitive files and payloads never leave the user's device, paired with stateless REST API v1 endpoints for categories, blogs, and contact submissions.
 * **What's Next:** Companion offline-capable Flutter & Dart Android app currently in development.
 * **Technologies:** `JavaScript` `HTML5` `CSS3` `Web APIs` `REST API` `Flutter`
